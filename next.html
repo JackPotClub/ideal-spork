@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>Yono 777 - Join Our Community</title>
+    <title>Yono 777 - Channels Adding Soon</title>
 
     <!-- Preload Background Artwork -->
     <link rel="preload" as="image" href="https://raw.githubusercontent.com/JackPotClub/miniature-dollop/4861b519cd35428bccd329b267a9d723bdd08659/file_000000001ac482119b5c018c5203ce0c.png">
@@ -140,9 +140,9 @@
 
         /* Title with Smooth Sheen */
         .royal-title {
-            font-size: 22px;
+            font-size: 21px;
             font-weight: 900;
-            letter-spacing: 0.8px;
+            letter-spacing: 0.7px;
             text-transform: uppercase;
             background: linear-gradient(
                 110deg,
@@ -203,15 +203,9 @@
         }
 
         .channel-card:hover {
-            transform: translateY(-3px) scale(1.015);
-            border-color: rgba(250, 204, 21, 0.72);
+            transform: translateY(-2px);
+            border-color: rgba(250, 204, 21, 0.58);
             background: rgba(5, 28, 27, 0.96);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.55), 0 0 14px rgba(250, 204, 21, 0.14);
-        }
-
-        .channel-card.error-highlight {
-            border-color: #ef4444;
-            box-shadow: 0 0 18px rgba(239, 68, 68, 0.45);
         }
 
         /* Telegram Icon with Shine */
@@ -225,13 +219,8 @@
             align-items: center;
             justify-content: center;
             margin-bottom: 6px;
-            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.42);
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35);
             overflow: hidden;
-            transition: transform 0.3s var(--ease-spring);
-        }
-
-        .channel-card:hover .tg-badge {
-            transform: scale(1.08) rotate(-3deg);
         }
 
         .tg-badge::after {
@@ -257,103 +246,61 @@
             40%, 100% { left: 160%; }
         }
 
-        /* Join Button with Smooth Shine */
-        .join-link-btn {
-            position: relative;
+        /* Pending / Adding Soon Pill */
+        .adding-pill {
             width: 100%;
             margin-top: 8px;
             padding: 7px 10px;
             border-radius: 999px;
-            font-size: 11.5px;
+            font-size: 10.5px;
             font-weight: 800;
-            letter-spacing: 0.7px;
+            letter-spacing: 0.6px;
             text-transform: uppercase;
-            text-decoration: none;
-            color: #1f1200;
-            background: linear-gradient(180deg, #ffe66d 0%, #facc15 55%, #eab308 100%);
-            border: 1px solid #fef08a;
-            box-shadow: 0 3px 0 #854d0e, 0 4px 10px rgba(250, 204, 21, 0.22);
-            transition:
-                transform 0.22s var(--ease-spring),
-                box-shadow 0.22s var(--ease-smooth),
-                filter 0.2s ease;
+            color: #fde68a;
+            background: rgba(245, 158, 11, 0.14);
+            border: 1px dashed rgba(250, 204, 21, 0.55);
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 5px;
-            cursor: pointer;
-            overflow: hidden;
+            cursor: default;
+            user-select: none;
         }
 
-        .join-link-btn::after {
-            content: '';
-            position: absolute;
-            top: -25%;
-            left: -80%;
-            width: 50%;
-            height: 150%;
-            background: linear-gradient(
-                90deg,
-                rgba(255, 255, 255, 0) 0%,
-                rgba(255, 255, 255, 0.75) 50%,
-                rgba(255, 255, 255, 0) 100%
-            );
-            transform: skewX(-24deg);
-            animation: joinShine 3.2s var(--ease-smooth) infinite;
-            animation-delay: var(--shine-delay, 0s);
-            pointer-events: none;
+        .dot-loader {
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background-color: #facc15;
+            animation: dotBlink 1.3s ease-in-out infinite;
         }
 
-        @keyframes joinShine {
-            0% { left: -80%; }
-            42%, 100% { left: 150%; }
+        @keyframes dotBlink {
+            0%, 100% { opacity: 0.3; transform: scale(0.85); }
+            50% { opacity: 1; transform: scale(1.15); }
         }
 
-        .join-link-btn:hover {
-            transform: translateY(-1.5px);
-            box-shadow: 0 4px 0 #854d0e, 0 6px 14px rgba(250, 204, 21, 0.35);
-            filter: brightness(1.04);
-        }
-
-        .join-link-btn:active {
-            transform: translateY(2px) scale(0.97);
-            box-shadow: 0 1px 0 #854d0e;
-        }
-
-        /* Warning Banner */
-        .warning-banner {
-            display: none;
+        /* Status Banner */
+        .status-banner {
+            display: flex;
             align-items: center;
             justify-content: center;
             gap: 8px;
             margin-top: 14px;
             padding: 11px 14px;
             border-radius: 12px;
-            background: rgba(127, 29, 29, 0.94);
-            border: 1.5px solid #f87171;
-            color: #fee2e2;
-            font-size: 13px;
-            font-weight: 800;
+            background: rgba(120, 53, 15, 0.92);
+            border: 1.5px solid #fbbf24;
+            color: #fef3c7;
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 1.4;
             text-align: center;
-            box-shadow: 0 6px 18px rgba(220, 38, 38, 0.35);
+            box-shadow: 0 6px 18px rgba(245, 158, 11, 0.25);
         }
 
-        .warning-banner.visible {
-            display: flex;
-            animation: bannerPopShake 0.48s var(--ease-smooth) both;
-        }
-
-        @keyframes bannerPopShake {
-            0% { opacity: 0; transform: translateY(-4px) scale(0.97); }
-            20% { opacity: 1; transform: translateX(-4px); }
-            40% { transform: translateX(4px); }
-            60% { transform: translateX(-3px); }
-            80% { transform: translateX(3px); }
-            100% { opacity: 1; transform: translateX(0) scale(1); }
-        }
-
-        /* NEXT Button with Rich Shine */
-        .next-btn {
+        /* Static Wait Button (No Click Action) */
+        .wait-btn {
             position: relative;
             width: 100%;
             margin-top: 14px;
@@ -367,23 +314,19 @@
                 0 0 22px rgba(250, 204, 21, 0.28),
                 inset 0 2px 2px rgba(255, 255, 255, 0.75);
             color: #1f1200;
-            font-size: 17px;
+            font-size: 15px;
             font-weight: 900;
-            letter-spacing: 1.5px;
+            letter-spacing: 1.1px;
             text-transform: uppercase;
             display: flex;
             align-items: center;
             justify-content: center;
             gap: 8px;
-            cursor: pointer;
+            cursor: default;
             overflow: hidden;
-            transition:
-                transform 0.24s var(--ease-spring),
-                box-shadow 0.24s var(--ease-smooth),
-                filter 0.2s ease;
         }
 
-        .next-btn::after {
+        .wait-btn::after {
             content: '';
             position: absolute;
             top: -25%;
@@ -397,28 +340,13 @@
                 rgba(255, 255, 255, 0) 100%
             );
             transform: skewX(-24deg);
-            animation: nextShine 2.6s var(--ease-smooth) infinite;
+            animation: btnShine 2.8s var(--ease-smooth) infinite;
             pointer-events: none;
         }
 
-        @keyframes nextShine {
+        @keyframes btnShine {
             0% { left: -75%; }
             48%, 100% { left: 145%; }
-        }
-
-        .next-btn:hover {
-            transform: translateY(-2px);
-            box-shadow:
-                0 7px 0 #92400e,
-                0 14px 28px rgba(0, 0, 0, 0.82),
-                0 0 28px rgba(250, 204, 21, 0.42),
-                inset 0 2px 3px rgba(255, 255, 255, 0.85);
-            filter: brightness(1.04);
-        }
-
-        .next-btn:active {
-            transform: translateY(3px) scale(0.98);
-            box-shadow: 0 2px 0 #92400e, 0 5px 12px rgba(0, 0, 0, 0.75);
         }
     </style>
 </head>
@@ -437,56 +365,56 @@
         <div class="bg-vignette"></div>
 
         <!-- Centered Community Card -->
-        <section class="community-card" aria-label="Telegram Community Verification">
+        <section id="communityCard" class="community-card" aria-label="Channels Adding Soon Status">
             <!-- Header -->
             <div class="text-center mb-4">
                 <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400/15 border border-amber-300/35 text-amber-300 text-[11px] font-bold tracking-wider uppercase mb-2">
-                    <span>★ STEP 1 OF 2 ★</span>
+                    <span class="dot-loader"></span>
+                    <span>Channels Adding</span>
                 </div>
-                <h1 class="royal-title">Join Our Community</h1>
+                <h1 class="royal-title">Adding Channels</h1>
                 <p class="text-xs text-gray-300 mt-1.5 font-medium leading-relaxed">
-                    Join all 6 official Telegram channels below to unlock your <span class="text-amber-300 font-bold">Yono 777 Voucher</span>
+                    Official Telegram channels are being added right now. Please <span class="text-amber-300 font-bold">wait some time</span> before joining.
                 </p>
             </div>
 
             <!-- 2-Column Grid of 6 Channels -->
             <div class="channels-grid" id="channelsList"></div>
 
-            <!-- Warning Banner -->
-            <div id="warningBanner" class="warning-banner" role="alert">
-                <svg class="w-5 h-5 text-red-300 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Wait Status Banner -->
+            <div id="statusBanner" class="status-banner" role="status">
+                <svg class="w-5 h-5 text-amber-300 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10"/>
-                    <line x1="12" y1="8" x2="12" y2="12"/>
-                    <line x1="12" y1="16" x2="12.01" y2="16"/>
+                    <polyline points="12 6 12 12 16 14"/>
                 </svg>
-                <span>Join All Channels</span>
+                <span>Channels are adding right now. Wait some time and check back soon.</span>
             </div>
 
-            <!-- NEXT Button -->
-            <button id="nextBtn" type="button" class="next-btn" onclick="showJoinAllAlert()">
-                <span>NEXT</span>
-                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="9 18 15 12 9 6"/>
+            <!-- Static Wait Button -->
+            <button id="waitBtn" type="button" class="wait-btn" tabindex="-1">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
                 </svg>
+                <span>WAIT SOME TIME</span>
             </button>
         </section>
     </main>
 
     <script>
         const CHANNELS = [
-            { id: 1, name: 'Channel 1', url: 'https://t.me/+DorKLJvVe6A0YTk1' },
-            { id: 2, name: 'Channel 2', url: 'https://t.me/+DorKLJvVe6A0YTk1' },
-            { id: 3, name: 'Channel 3', url: 'https://t.me/+DorKLJvVe6A0YTk1' },
-            { id: 4, name: 'Channel 4', url: 'https://t.me/+DorKLJvVe6A0YTk1' },
-            { id: 5, name: 'Channel 5', url: 'https://t.me/+DorKLJvVe6A0YTk1' },
-            { id: 6, name: 'Channel 6', url: 'https://t.me/+DorKLJvVe6A0YTk1' }
+            { id: 1, name: 'Channel 1', status: 'Adding Soon' },
+            { id: 2, name: 'Channel 2', status: 'Adding Soon' },
+            { id: 3, name: 'Channel 3', status: 'Adding Soon' },
+            { id: 4, name: 'Channel 4', status: 'Adding Soon' },
+            { id: 5, name: 'Channel 5', status: 'Adding Soon' },
+            { id: 6, name: 'Channel 6', status: 'Adding Soon' }
         ];
 
         function renderChannels() {
             const listEl = document.getElementById('channelsList');
             listEl.innerHTML = CHANNELS.map((ch, idx) => {
                 const enterDelay = (0.12 + idx * 0.06).toFixed(2);
-                const shineDelay = (idx * 0.35).toFixed(2);
                 return `
                     <div class="channel-card" id="row-${ch.id}" data-channel="${ch.id}" style="--delay: ${enterDelay}s;">
                         <div class="tg-badge">
@@ -496,38 +424,18 @@
                         </div>
                         <div>
                             <div class="text-xs sm:text-sm font-extrabold text-white tracking-wide">${ch.name}</div>
-                            <div class="text-[10px] font-semibold text-amber-300/90 mt-0.5">Required</div>
+                            <div class="text-[10px] font-semibold text-amber-300/90 mt-0.5">${ch.status}</div>
                         </div>
-                        <a
-                            href="${ch.url}"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="join-link-btn"
-                            style="--shine-delay: ${shineDelay}s;"
-                        >
-                            <span>JOIN</span>
-                        </a>
+                        <div class="adding-pill" aria-disabled="true">
+                            <span class="dot-loader"></span>
+                            <span>ADDING SOON</span>
+                        </div>
                     </div>
                 `;
             }).join('');
         }
 
-        function showJoinAllAlert() {
-            const warningBanner = document.getElementById('warningBanner');
-
-            warningBanner.classList.remove('visible');
-            void warningBanner.offsetWidth;
-            warningBanner.classList.add('visible');
-
-            CHANNELS.forEach((ch) => {
-                const card = document.getElementById(`row-${ch.id}`);
-                if (card) {
-                    card.classList.add('error-highlight');
-                }
-            });
-        }
-
         renderChannels();
     </script>
 </body>
-  </html>
+</html>
